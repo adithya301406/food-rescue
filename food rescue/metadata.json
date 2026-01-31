@@ -1,0 +1,8 @@
+{
+  "name": "FoodShare: Reduce Waste, Feed Souls",
+  "description": "A comprehensive platform connecting food donors (restaurants, hotels, events) with NGOs and orphanages through automated logistics and smart matching to eliminate food waste.",
+  "requestFramePermissions": [
+    "geolocation",
+    "camera"
+  ]
+}
